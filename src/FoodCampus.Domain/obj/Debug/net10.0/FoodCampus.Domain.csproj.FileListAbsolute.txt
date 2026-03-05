@@ -1,0 +1,11 @@
+C:\sistema_dilevery\src\FoodCampus.Domain\bin\Debug\net10.0\FoodCampus.Domain.deps.json
+C:\sistema_dilevery\src\FoodCampus.Domain\bin\Debug\net10.0\FoodCampus.Domain.dll
+C:\sistema_dilevery\src\FoodCampus.Domain\bin\Debug\net10.0\FoodCampus.Domain.pdb
+C:\sistema_dilevery\src\FoodCampus.Domain\obj\Debug\net10.0\FoodCampus.Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\sistema_dilevery\src\FoodCampus.Domain\obj\Debug\net10.0\FoodCampus.Domain.AssemblyInfoInputs.cache
+C:\sistema_dilevery\src\FoodCampus.Domain\obj\Debug\net10.0\FoodCampus.Domain.AssemblyInfo.cs
+C:\sistema_dilevery\src\FoodCampus.Domain\obj\Debug\net10.0\FoodCampus.Domain.csproj.CoreCompileInputs.cache
+C:\sistema_dilevery\src\FoodCampus.Domain\obj\Debug\net10.0\FoodCampus.Domain.dll
+C:\sistema_dilevery\src\FoodCampus.Domain\obj\Debug\net10.0\refint\FoodCampus.Domain.dll
+C:\sistema_dilevery\src\FoodCampus.Domain\obj\Debug\net10.0\FoodCampus.Domain.pdb
+C:\sistema_dilevery\src\FoodCampus.Domain\obj\Debug\net10.0\ref\FoodCampus.Domain.dll
